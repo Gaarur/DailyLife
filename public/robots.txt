@@ -1,0 +1,10 @@
+# *
+User-agent: *
+Allow: /
+
+# Disallow admin routes (if any in future)
+Disallow: /api/
+Disallow: /_next/
+
+# Sitemap location
+Sitemap: https://dailylifecare.com/sitemap.xml

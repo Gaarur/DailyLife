@@ -1,0 +1,58 @@
+[
+    {
+        "id": "hair-skin",
+        "name": "Hair & Skin Problems",
+        "slug": "hair-skin",
+        "description": "Expert tips and solutions for common hair and skin issues faced in daily life",
+        "icon": "Sparkles",
+        "color": "from-pink-500 to-rose-500"
+    },
+    {
+        "id": "vitamins",
+        "name": "Vitamins & Deficiency",
+        "slug": "vitamins",
+        "description": "Understanding vitamin deficiencies and their impact on your health",
+        "icon": "Pill",
+        "color": "from-orange-500 to-amber-500"
+    },
+    {
+        "id": "eye-vision",
+        "name": "Eye & Vision Issues",
+        "slug": "eye-vision",
+        "description": "Protect your eyes and maintain healthy vision in the digital age",
+        "icon": "Eye",
+        "color": "from-blue-500 to-cyan-500"
+    },
+    {
+        "id": "mental-health",
+        "name": "Mental Health & Stress",
+        "slug": "mental-health",
+        "description": "Managing stress and maintaining mental wellness in daily life",
+        "icon": "Brain",
+        "color": "from-purple-500 to-indigo-500"
+    },
+    {
+        "id": "fitness",
+        "name": "Fitness & Home Remedies",
+        "slug": "fitness",
+        "description": "Simple fitness tips and effective home remedies for common ailments",
+        "icon": "Dumbbell",
+        "color": "from-green-500 to-emerald-500"
+    },
+    {
+        "id": "lifestyle-sleep",
+        "name": "Lifestyle & Sleep",
+        "slug": "lifestyle-sleep",
+        "description": "Improve your lifestyle habits and sleep quality for better health",
+        "icon": "Moon",
+        "color": "from-violet-500 to-purple-500"
+    },
+    {
+        "id": "screen-effects",
+        "name": "Phone & Screen Side Effects",
+        "slug": "screen-effects",
+        "description": "Understanding and managing the health impacts of excessive screen time",
+        "icon": "Smartphone",
+        "color": "from-slate-500 to-gray-600"
+    }
+]
